@@ -1,0 +1,87 @@
+# Stock Research Helper Configuration
+# Customize your watchlists and research categories here
+
+# Bitcoin ETF watchlist
+btc_etfs:
+  IBIT: "iShares Bitcoin Trust"
+  FBTC: "Fidelity Wise Origin Bitcoin Fund"
+  GBTC: "Grayscale Bitcoin Trust"
+  BITO: "ProShares Bitcoin Strategy ETF"
+  BITB: "Bitwise Bitcoin ETF"
+  ARKB: "ARK 21Shares Bitcoin ETF"
+
+# Ethereum ETF watchlist
+eth_etfs:
+  ETHE: "Grayscale Ethereum Trust"
+  FETH: "Fidelity Ethereum Fund"
+  ETHV: "Valkyrie Ethereum Strategy ETF"
+
+# Bitcoin proxy/treasury plays
+btc_proxies:
+  MSTR: "MicroStrategy (BTC Treasury)"
+  COIN: "Coinbase (Crypto Exchange)"
+  BLOK: "Amplify Transformational Data Sharing ETF"
+  RIOT: "Riot Platforms (Bitcoin Mining)"
+  MARA: "Marathon Digital Holdings (Bitcoin Mining)"
+  CLSK: "CleanSpark (Bitcoin Mining)"
+
+# Traditional tech stocks (for comparison)
+tech_stocks:
+  AAPL: "Apple Inc."
+  MSFT: "Microsoft Corporation"
+  GOOGL: "Alphabet Inc."
+  AMZN: "Amazon.com Inc."
+  NVDA: "NVIDIA Corporation"
+  TSLA: "Tesla, Inc."
+
+# Index ETFs (for benchmarking)
+index_etfs:
+  SPY: "SPDR S&P 500 ETF Trust"
+  QQQ: "Invesco QQQ Trust"
+  VTI: "Vanguard Total Stock Market ETF"
+  VOO: "Vanguard S&P 500 ETF"
+  IWM: "iShares Russell 2000 ETF"
+
+# High dividend yield stocks (for cash flow)
+high_dividend_stocks:
+  T: "AT&T Inc."
+  VZ: "Verizon Communications"
+  MO: "Altria Group"
+  BTI: "British American Tobacco"
+  CVX: "Chevron Corporation"
+  XOM: "Exxon Mobil Corporation"
+  KMI: "Kinder Morgan"
+  OKE: "ONEOK Inc."
+  ET: "Energy Transfer LP"
+  AGNC: "AGNC Investment Corp (mREIT)"
+
+# Dividend ETFs (diversified income)
+dividend_etfs:
+  VYM: "Vanguard High Dividend Yield ETF"
+  SCHD: "Schwab U.S. Dividend Equity ETF"
+  JEPI: "JPMorgan Equity Premium Income ETF"
+  JEPQ: "JPMorgan Nasdaq Equity Premium Income ETF"
+  QYLD: "Global X NASDAQ 100 Covered Call ETF"
+  RYLD: "Global X Russell 2000 Covered Call ETF"
+  DIV: "Global X SuperDividend ETF"
+  SDIV: "Global X SuperDividend U.S. ETF"
+
+# REITs (Real Estate Investment Trusts - high yield)
+high_yield_reits:
+  O: "Realty Income Corporation (Monthly Dividend)"
+  STAG: "STAG Industrial"
+  MPW: "Medical Properties Trust"
+  VICI: "VICI Properties"
+  WPC: "W. P. Carey"
+  GLAD: "Gladstone Capital Corporation"
+
+# Cache settings
+cache:
+  enabled: true
+  ttl_seconds: 300  # 5 minutes
+
+# API settings
+api:
+  max_workers: 10  # For parallel fetching
+  timeout_seconds: 10
+  retry_attempts: 3

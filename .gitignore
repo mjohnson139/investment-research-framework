@@ -1,0 +1,35 @@
+# API Keys and Secrets
+config.yaml
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (should be in separate encrypted repo)
+reports/
+analysis/
+meta/
+accounts/
+ideas/
+*.json
+!config.example.yaml
